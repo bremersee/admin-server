@@ -1,6 +1,6 @@
 # Bremersee's Spring Boot Admin Server
 
-[![codecov](https://codecov.io/gh/bremersee/admin-server/branch/main/graph/badge.svg)](https://codecov.io/gh/bremersee/admin-server)
+[![codecov](https://codecov.io/gh/bremersee/config-server/graph/badge.svg?token=xdWDrcLcYG)](https://codecov.io/gh/bremersee/config-server)
 
 This admin server is more or less a plain Spring Boot Admin Server:
 
@@ -11,4 +11,4 @@ This admin server is more or less a plain Spring Boot Admin Server:
 </dependency>
 ```
 
-[Maven-Site](https://bremersee.github.io/admin-server/1.0.6-SNAPSHOT/index.html)
+[Maven-Site](https://bremersee.github.io/admin-server/1.0.6/index.html)
