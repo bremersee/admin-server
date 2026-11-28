@@ -1,6 +1,6 @@
 # Bremersee's Spring Boot Admin Server
 
-[![codecov](https://codecov.io/gh/bremersee/config-server/graph/badge.svg?token=xdWDrcLcYG)](https://codecov.io/gh/bremersee/config-server)
+[![codecov](https://codecov.io/gh/bremersee/admin-server/branch/develop/graph/badge.svg?token=AWy4wEHQiV)](https://codecov.io/gh/bremersee/admin-server)
 
 This admin server is more or less a plain Spring Boot Admin Server:
 
