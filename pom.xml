@@ -7,12 +7,12 @@
   <parent>
     <groupId>org.bremersee</groupId>
     <artifactId>common-service-parent</artifactId>
-    <version>6.1.7</version>
+    <version>6.1.8</version>
     <relativePath/> <!-- lookup parent from repository -->
   </parent>
 
   <artifactId>admin-server</artifactId>
-  <version>1.0.5</version>
+  <version>1.0.6</version>
 
   <name>admin-server</name>
   <description>Bremersee's Spring Boot Admin Server</description>
